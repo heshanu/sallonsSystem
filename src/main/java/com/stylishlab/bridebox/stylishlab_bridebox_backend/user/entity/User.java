@@ -54,7 +54,7 @@ public class User {
     @PrePersist
     public void ensureEmail() {
         if (this.email == null && this.username != null) {
-            this.email = this.username + "@stylishlab.com";
+            this.email = this.username;
         }
     }
 
